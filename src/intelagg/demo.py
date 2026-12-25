@@ -21,6 +21,41 @@ from intelagg.fetch import STAMP
 
 DAY1 = datetime(2026, 12, 1, 6, 0, tzinfo=UTC)
 DAY2 = DAY1 + timedelta(days=1)
+THREATFOX_COLUMNS = [
+    "first_seen_utc",
+    "ioc_id",
+    "ioc_value",
+    "ioc_type",
+    "threat_type",
+    "fk_malware",
+    "malware_alias",
+    "malware_printable",
+    "last_seen_utc",
+    "confidence_level",
+    "is_compromised",
+    "reference",
+    "tags",
+    "anonymous",
+    "reporter",
+]
+BAZAAR_COLUMNS = [
+    "first_seen_utc",
+    "sha256_hash",
+    "md5_hash",
+    "sha1_hash",
+    "reporter",
+    "file_name",
+    "file_type_guess",
+    "mime_type",
+    "signature",
+    "clamav",
+    "vtpercent",
+    "imphash",
+    "ssdeep",
+    "tlsh",
+]
+THREATFOX_HEADER = "# " + ",".join(f'"{c}"' for c in THREATFOX_COLUMNS)
+BAZAAR_HEADER = "# " + ",".join(f'"{c}"' for c in BAZAAR_COLUMNS)
 
 
 def _hashes(n: int) -> tuple[str, str, str]:
@@ -187,9 +222,7 @@ def threatfox(day: datetime) -> bytes:
         "# Terms of use: https://threatfox.abuse.ch/faq/#tos            #",
         "################################################################",
         "#",
-        '# "first_seen_utc","ioc_id","ioc_value","ioc_type","threat_type","fk_malware","malware_alias",'
-        '"malware_printable","last_seen_utc","confidence_level","is_compromised","reference","tags","anonymous",'
-        '"reporter"',
+        THREATFOX_HEADER,
     ]
     for first, iid, value, itype, threat, fk, printable, conf, tags in rows:
         compromised = "True" if value == "cdn.popular.example" else "False"
@@ -222,8 +255,7 @@ def bazaar(day: datetime) -> bytes:
         f"# Last updated: {_stamp(day - timedelta(minutes=3))} UTC                    #",
         "################################################################",
         "#",
-        '# "first_seen_utc","sha256_hash","md5_hash","sha1_hash","reporter","file_name","file_type_guess",'
-        '"mime_type","signature","clamav","vtpercent","imphash","ssdeep","tlsh"',
+        BAZAAR_HEADER,
     ]
     for n, sig, ftype in ((1, "AgentTesla", "exe"), (2, "Formbook", "exe"), (3, "n/a", "zip")):
         sha256, md5, sha1 = _hashes(n)

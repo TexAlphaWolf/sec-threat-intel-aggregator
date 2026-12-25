@@ -258,7 +258,7 @@ def serve(db: Path, *, host: str, port: int, min_score: int, data: Path | None, 
     try:
         server.serve_forever()
     except KeyboardInterrupt:
-        pass
+        log.info("stopped by the user")  # Ctrl+C is the normal way to stop the service in a terminal
     finally:
         stop.set()
         server.server_close()
