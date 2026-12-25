@@ -32,7 +32,8 @@ def get(url: str, method: str = "GET") -> tuple[int, str, str]:
         with urllib.request.urlopen(request) as r:
             return r.status, r.headers["Content-Type"], r.read().decode()
     except urllib.error.HTTPError as exc:
-        return exc.code, exc.headers["Content-Type"], exc.read().decode()
+        with exc:
+            return exc.code, exc.headers["Content-Type"], exc.read().decode()
 
 
 def test_routes(service: tuple[str, serve.Service]) -> None:

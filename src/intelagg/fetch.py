@@ -152,6 +152,7 @@ def fetch(
             etag = response.headers.get("ETag")
             modified = response.headers.get("Last-Modified")
     except urllib.error.HTTPError as exc:
+        exc.close()  # an HTTP error carries the open response; Python 3.14 warns if it is left to the collector
         partial.unlink(missing_ok=True)
         result.seconds = round(time.monotonic() - started, 3)
         if exc.code == 304:
