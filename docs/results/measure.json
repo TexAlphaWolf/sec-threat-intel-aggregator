@@ -1,0 +1,937 @@
+{
+ "now": "2026-12-25T09:22:42Z",
+ "allowlist_size": 10000,
+ "sources": [
+  {
+   "name": "feodo",
+   "title": "abuse.ch Feodo Tracker: botnet C2 servers",
+   "kind": "indicators",
+   "weight": 0.9,
+   "snapshots": 2,
+   "distinct_files": 1,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": null,
+   "rows": 5,
+   "accepted": 5,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 5,
+   "unique": 5,
+   "duplicates": 0,
+   "by_type": {
+    "ipv4": 5
+   },
+   "ingest_seconds": 0.0,
+   "download": {
+    "statuses": {
+     "new": 1,
+     "unchanged": 1
+    },
+    "bytes": 1763,
+    "seconds": 0.3
+   },
+   "reported_age_days": {
+    "median": 345.5,
+    "p90": 359.8,
+    "max": 1664.5,
+    "with_date": 5
+   },
+   "addresses_in_drop": 0,
+   "addresses_tor_exit": 0
+  },
+  {
+   "name": "urlhaus",
+   "title": "abuse.ch URLhaus: malware distribution URLs (last 30 days)",
+   "kind": "indicators",
+   "weight": 0.85,
+   "snapshots": 2,
+   "distinct_files": 2,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": "2026-12-25T08:59:49Z",
+   "rows": 248523,
+   "accepted": 248517,
+   "accepted_pct": 100.0,
+   "rejected": {
+    "non-public address": 5,
+    "invalid top-level domain": 1
+   },
+   "rejected_examples": {
+    "invalid top-level domain": "http://138.124.180",
+    "non-public address": "http://100.76.232.45/lvn3/eU"
+   },
+   "sightings": 248517,
+   "unique": 248515,
+   "duplicates": 2,
+   "by_type": {
+    "url": 248515
+   },
+   "ingest_seconds": 7.53,
+   "download": {
+    "statuses": {
+     "new": 2
+    },
+    "bytes": 64588371,
+    "seconds": 355.911
+   },
+   "reported_age_days": {
+    "median": 10.9,
+    "p90": 18.9,
+    "max": 30.4,
+    "with_date": 248515
+   },
+   "churn": {
+    "days": 0.39,
+    "added": 15437,
+    "removed": 634,
+    "first_unique": 233712,
+    "still_listed_from_first": 233078,
+    "still_listed_pct": 99.7
+   },
+   "popular_domain_hits": 212565,
+   "popular_domain_pct": 85.5,
+   "popular_domains_top": [
+    {
+     "domain": "githubusercontent.com",
+     "rank": 329,
+     "entries": 207587
+    },
+    {
+     "domain": "github.com",
+     "rank": 31,
+     "entries": 4089
+    },
+    {
+     "domain": "amazonaws.com",
+     "rank": 4,
+     "entries": 138
+    },
+    {
+     "domain": "gitlab.com",
+     "rank": 418,
+     "entries": 133
+    },
+    {
+     "domain": "dropbox.com",
+     "rank": 141,
+     "entries": 121
+    },
+    {
+     "domain": "duckdns.org",
+     "rank": 140,
+     "entries": 83
+    },
+    {
+     "domain": "sslip.io",
+     "rank": 1294,
+     "entries": 53
+    },
+    {
+     "domain": "pages.dev",
+     "rank": 188,
+     "entries": 52
+    }
+   ]
+  },
+  {
+   "name": "threatfox",
+   "title": "abuse.ch ThreatFox: IOCs shared by the community (recent additions)",
+   "kind": "indicators",
+   "weight": 0.8,
+   "snapshots": 2,
+   "distinct_files": 2,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": "2026-12-25T09:05:34Z",
+   "rows": 9881,
+   "accepted": 9881,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 9881,
+   "unique": 7741,
+   "duplicates": 2140,
+   "by_type": {
+    "domain": 539,
+    "ipv4": 6275,
+    "md5": 119,
+    "sha1": 118,
+    "sha256": 274,
+    "url": 416
+   },
+   "ingest_seconds": 0.195,
+   "download": {
+    "statuses": {
+     "new": 2
+    },
+    "bytes": 2324341,
+    "seconds": 9.29
+   },
+   "reported_age_days": {
+    "median": 12.1,
+    "p90": 61.0,
+    "max": 1933.4,
+    "with_date": 7741
+   },
+   "churn": {
+    "days": 0.39,
+    "added": 905,
+    "removed": 1528,
+    "first_unique": 8364,
+    "still_listed_from_first": 6836,
+    "still_listed_pct": 81.7
+   },
+   "addresses_in_drop": 637,
+   "addresses_tor_exit": 0,
+   "popular_domain_hits": 57,
+   "popular_domain_pct": 6.0,
+   "popular_domains_top": [
+    {
+     "domain": "workers.dev",
+     "rank": 134,
+     "entries": 23
+    },
+    {
+     "domain": "amazonaws.com",
+     "rank": 4,
+     "entries": 15
+    },
+    {
+     "domain": "duckdns.org",
+     "rank": 140,
+     "entries": 4
+    },
+    {
+     "domain": "pages.dev",
+     "rank": 188,
+     "entries": 4
+    },
+    {
+     "domain": "localto.net",
+     "rank": 5889,
+     "entries": 4
+    },
+    {
+     "domain": "asuscomm.com",
+     "rank": 3113,
+     "entries": 2
+    },
+    {
+     "domain": "on.aws",
+     "rank": 325,
+     "entries": 1
+    },
+    {
+     "domain": "firebaseio.com",
+     "rank": 874,
+     "entries": 1
+    }
+   ]
+  },
+  {
+   "name": "bazaar",
+   "title": "abuse.ch MalwareBazaar: malware sample hashes (last 48 hours)",
+   "kind": "indicators",
+   "weight": 0.9,
+   "snapshots": 2,
+   "distinct_files": 2,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": "2026-12-25T09:19:56Z",
+   "rows": 1270,
+   "accepted": 1270,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 3810,
+   "unique": 3810,
+   "duplicates": 0,
+   "by_type": {
+    "md5": 1270,
+    "sha1": 1270,
+    "sha256": 1270
+   },
+   "ingest_seconds": 0.023,
+   "download": {
+    "statuses": {
+     "new": 2
+    },
+    "bytes": 564459,
+    "seconds": 2.187
+   },
+   "reported_age_days": {
+    "median": 1.2,
+    "p90": 1.8,
+    "max": 2.0,
+    "with_date": 3810
+   },
+   "churn": {
+    "days": 0.39,
+    "added": 579,
+    "removed": 1347,
+    "first_unique": 4578,
+    "still_listed_from_first": 3231,
+    "still_listed_pct": 70.6
+   }
+  },
+  {
+   "name": "spamhaus_drop",
+   "title": "Spamhaus DROP: netblocks controlled by criminals (IPv4)",
+   "kind": "indicators",
+   "weight": 0.95,
+   "snapshots": 2,
+   "distinct_files": 1,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": "2026-12-22T15:26:44Z",
+   "rows": 1769,
+   "accepted": 1769,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 1769,
+   "unique": 1767,
+   "duplicates": 2,
+   "by_type": {
+    "cidr": 1767
+   },
+   "ingest_seconds": 0.001,
+   "download": {
+    "statuses": {
+     "new": 1,
+     "unchanged": 1
+    },
+    "bytes": 108086,
+    "seconds": 0.441
+   }
+  },
+  {
+   "name": "spamhaus_drop_v6",
+   "title": "Spamhaus DROP: netblocks controlled by criminals (IPv6)",
+   "kind": "indicators",
+   "weight": 0.95,
+   "snapshots": 2,
+   "distinct_files": 1,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": "2026-12-22T12:56:44Z",
+   "rows": 91,
+   "accepted": 91,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 91,
+   "unique": 91,
+   "duplicates": 0,
+   "by_type": {
+    "cidr": 91
+   },
+   "ingest_seconds": 0.001,
+   "download": {
+    "statuses": {
+     "new": 1,
+     "unchanged": 1
+    },
+    "bytes": 5901,
+    "seconds": 0.352
+   }
+  },
+  {
+   "name": "et_compromised",
+   "title": "Proofpoint Emerging Threats: compromised hosts",
+   "kind": "indicators",
+   "weight": 0.6,
+   "snapshots": 2,
+   "distinct_files": 1,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": null,
+   "rows": 1884,
+   "accepted": 1884,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 1884,
+   "unique": 1884,
+   "duplicates": 0,
+   "by_type": {
+    "ipv4": 1884
+   },
+   "ingest_seconds": 0.001,
+   "download": {
+    "statuses": {
+     "new": 1,
+     "unchanged": 1
+    },
+    "bytes": 26903,
+    "seconds": 0.745
+   },
+   "addresses_in_drop": 39,
+   "addresses_tor_exit": 0
+  },
+  {
+   "name": "blocklist_de",
+   "title": "blocklist.de: hosts that attacked its sensors in the last 48 hours",
+   "kind": "indicators",
+   "weight": 0.5,
+   "snapshots": 2,
+   "distinct_files": 2,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": null,
+   "rows": 26684,
+   "accepted": 26684,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 26684,
+   "unique": 26684,
+   "duplicates": 0,
+   "by_type": {
+    "ipv4": 26163,
+    "ipv6": 521
+   },
+   "ingest_seconds": 0.246,
+   "download": {
+    "statuses": {
+     "new": 2
+    },
+    "bytes": 388156,
+    "seconds": 0.386
+   },
+   "churn": {
+    "days": 0.39,
+    "added": 2890,
+    "removed": 2817,
+    "first_unique": 26611,
+    "still_listed_from_first": 23794,
+    "still_listed_pct": 89.4
+   },
+   "addresses_in_drop": 550,
+   "addresses_tor_exit": 24
+  },
+  {
+   "name": "cins",
+   "title": "CINS Army: hosts with a poor reputation in the Sentinel IPS network",
+   "kind": "indicators",
+   "weight": 0.5,
+   "snapshots": 2,
+   "distinct_files": 2,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": null,
+   "rows": 15000,
+   "accepted": 15000,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 15000,
+   "unique": 15000,
+   "duplicates": 0,
+   "by_type": {
+    "ipv4": 15000
+   },
+   "ingest_seconds": 0.116,
+   "download": {
+    "statuses": {
+     "new": 2
+    },
+    "bytes": 213614,
+    "seconds": 1.163
+   },
+   "churn": {
+    "days": 0.39,
+    "added": 4981,
+    "removed": 4981,
+    "first_unique": 15000,
+    "still_listed_from_first": 10019,
+    "still_listed_pct": 66.8
+   },
+   "addresses_in_drop": 4,
+   "addresses_tor_exit": 0
+  },
+  {
+   "name": "openphish",
+   "title": "OpenPhish community feed: phishing URLs",
+   "kind": "indicators",
+   "weight": 0.75,
+   "snapshots": 2,
+   "distinct_files": 1,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": null,
+   "rows": 300,
+   "accepted": 300,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 300,
+   "unique": 300,
+   "duplicates": 0,
+   "by_type": {
+    "url": 300
+   },
+   "ingest_seconds": 0.001,
+   "download": {
+    "statuses": {
+     "new": 1,
+     "unchanged": 1
+    },
+    "bytes": 16523,
+    "seconds": 0.535
+   },
+   "popular_domain_hits": 197,
+   "popular_domain_pct": 65.7,
+   "popular_domains_top": [
+    {
+     "domain": "pages.dev",
+     "rank": 188,
+     "entries": 80
+    },
+    {
+     "domain": "vercel.app",
+     "rank": 558,
+     "entries": 37
+    },
+    {
+     "domain": "workers.dev",
+     "rank": 134,
+     "entries": 22
+    },
+    {
+     "domain": "github.io",
+     "rank": 131,
+     "entries": 13
+    },
+    {
+     "domain": "blogspot.com",
+     "rank": 98,
+     "entries": 11
+    },
+    {
+     "domain": "netlify.app",
+     "rank": 735,
+     "entries": 10
+    },
+    {
+     "domain": "gitbook.io",
+     "rank": 2832,
+     "entries": 6
+    },
+    {
+     "domain": "sslip.io",
+     "rank": 1294,
+     "entries": 4
+    }
+   ]
+  },
+  {
+   "name": "cisa_kev",
+   "title": "CISA Known Exploited Vulnerabilities",
+   "kind": "indicators",
+   "weight": 0.9,
+   "snapshots": 2,
+   "distinct_files": 1,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": "2026-12-23T17:48:01Z",
+   "rows": 1867,
+   "accepted": 1867,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 1867,
+   "unique": 1867,
+   "duplicates": 0,
+   "by_type": {
+    "cve": 1867
+   },
+   "ingest_seconds": 0.003,
+   "download": {
+    "statuses": {
+     "new": 1,
+     "unchanged": 1
+    },
+    "bytes": 2012516,
+    "seconds": 1.003
+   },
+   "reported_age_days": {
+    "median": 1316.4,
+    "p90": 1878.4,
+    "max": 1878.4,
+    "with_date": 1867
+   }
+  },
+  {
+   "name": "tor_exit",
+   "title": "Tor Project: current exit relays (context, not malicious by itself)",
+   "kind": "context",
+   "weight": 0.0,
+   "snapshots": 2,
+   "distinct_files": 2,
+   "first_observed": "2026-12-24T23:59:33Z",
+   "last_observed": "2026-12-25T09:22:42Z",
+   "feed_time": null,
+   "rows": 1346,
+   "accepted": 1346,
+   "accepted_pct": 100.0,
+   "rejected": {},
+   "rejected_examples": {},
+   "sightings": 1346,
+   "unique": 1346,
+   "duplicates": 0,
+   "by_type": {
+    "ipv4": 1346
+   },
+   "ingest_seconds": 0.014,
+   "download": {
+    "statuses": {
+     "new": 2
+    },
+    "bytes": 19151,
+    "seconds": 0.319
+   },
+   "churn": {
+    "days": 0.39,
+    "added": 1,
+    "removed": 2,
+    "first_unique": 1347,
+    "still_listed_from_first": 1345,
+    "still_listed_pct": 99.9
+   }
+  },
+  {
+   "name": "epss",
+   "title": "FIRST EPSS: probability that a CVE is exploited in the next 30 days",
+   "kind": "enrichment",
+   "loaded_at": "2026-12-24T23:59:33Z"
+  },
+  {
+   "name": "tranco",
+   "title": "Tranco: research list of the most popular domains (allowlist)",
+   "kind": "allowlist",
+   "loaded_at": "2026-12-24T23:59:33Z"
+  }
+ ],
+ "totals": {
+  "sources_with_data": 12,
+  "rows": 307274,
+  "accepted": 307268,
+  "per_source_unique": 307664,
+  "listed_now": 305963,
+  "cross_source_duplicates": 1701,
+  "in_two_or_more": 1685,
+  "by_type": {
+   "cidr": 1858,
+   "cve": 1867,
+   "domain": 539,
+   "ipv4": 48030,
+   "ipv6": 521,
+   "md5": 1340,
+   "sha1": 1340,
+   "sha256": 1388,
+   "url": 249080
+  },
+  "unlisted_kept": 11032
+ },
+ "sources_per_indicator": {
+  "address": {
+   "1": 47270,
+   "2": 1265,
+   "3": 16
+  },
+  "cve": {
+   "1": 1867
+  },
+  "domain": {
+   "1": 539
+  },
+  "hash": {
+   "1": 3815,
+   "2": 253
+  },
+  "network": {
+   "1": 1858
+  },
+  "url": {
+   "1": 248929,
+   "2": 151
+  }
+ },
+ "overlap": {
+  "address": [
+   {
+    "a": "feodo",
+    "b": "threatfox",
+    "a_size": 5,
+    "b_size": 6275,
+    "both": 0,
+    "jaccard": 0.0
+   },
+   {
+    "a": "feodo",
+    "b": "et_compromised",
+    "a_size": 5,
+    "b_size": 1884,
+    "both": 0,
+    "jaccard": 0.0
+   },
+   {
+    "a": "feodo",
+    "b": "blocklist_de",
+    "a_size": 5,
+    "b_size": 26684,
+    "both": 0,
+    "jaccard": 0.0
+   },
+   {
+    "a": "feodo",
+    "b": "cins",
+    "a_size": 5,
+    "b_size": 15000,
+    "both": 0,
+    "jaccard": 0.0
+   },
+   {
+    "a": "threatfox",
+    "b": "et_compromised",
+    "a_size": 6275,
+    "b_size": 1884,
+    "both": 2,
+    "jaccard": 0.0002
+   },
+   {
+    "a": "threatfox",
+    "b": "blocklist_de",
+    "a_size": 6275,
+    "b_size": 26684,
+    "both": 6,
+    "jaccard": 0.0002
+   },
+   {
+    "a": "threatfox",
+    "b": "cins",
+    "a_size": 6275,
+    "b_size": 15000,
+    "both": 3,
+    "jaccard": 0.0001
+   },
+   {
+    "a": "et_compromised",
+    "b": "blocklist_de",
+    "a_size": 1884,
+    "b_size": 26684,
+    "both": 947,
+    "jaccard": 0.0343
+   },
+   {
+    "a": "et_compromised",
+    "b": "cins",
+    "a_size": 1884,
+    "b_size": 15000,
+    "both": 86,
+    "jaccard": 0.0051
+   },
+   {
+    "a": "blocklist_de",
+    "b": "cins",
+    "a_size": 26684,
+    "b_size": 15000,
+    "both": 269,
+    "jaccard": 0.0065
+   }
+  ],
+  "network": [
+   {
+    "a": "spamhaus_drop",
+    "b": "spamhaus_drop_v6",
+    "a_size": 1767,
+    "b_size": 91,
+    "both": 0,
+    "jaccard": 0.0
+   }
+  ],
+  "url": [
+   {
+    "a": "urlhaus",
+    "b": "threatfox",
+    "a_size": 248515,
+    "b_size": 416,
+    "both": 151,
+    "jaccard": 0.0006
+   },
+   {
+    "a": "urlhaus",
+    "b": "openphish",
+    "a_size": 248515,
+    "b_size": 300,
+    "both": 0,
+    "jaccard": 0.0
+   },
+   {
+    "a": "threatfox",
+    "b": "openphish",
+    "a_size": 416,
+    "b_size": 300,
+    "both": 0,
+    "jaccard": 0.0
+   }
+  ],
+  "hash": [
+   {
+    "a": "threatfox",
+    "b": "bazaar",
+    "a_size": 511,
+    "b_size": 3810,
+    "both": 253,
+    "jaccard": 0.0622
+   }
+  ]
+ },
+ "drop_networks": 1780,
+ "scores": {
+  "histogram": {
+   "0-9": 0,
+   "10-19": 0,
+   "20-29": 1,
+   "30-39": 48,
+   "40-49": 36088,
+   "50-59": 39514,
+   "60-69": 4852,
+   "70-79": 950,
+   "80-89": 215566,
+   "90-100": 8944
+  }
+ },
+ "blocklists": {
+  "30": {
+   "cidr": 1858,
+   "cve": 1867,
+   "domain": 512,
+   "ipv4": 48030,
+   "ipv6": 521,
+   "md5": 1340,
+   "sha1": 1340,
+   "sha256": 1388,
+   "url": 249080
+  },
+  "50": {
+   "cidr": 1858,
+   "cve": 1867,
+   "domain": 162,
+   "ipv4": 46719,
+   "ipv6": 521,
+   "md5": 1340,
+   "sha1": 1340,
+   "sha256": 1385,
+   "url": 214614
+  },
+  "70": {
+   "cidr": 1858,
+   "cve": 1867,
+   "domain": 112,
+   "ipv4": 3025,
+   "md5": 1340,
+   "sha1": 1340,
+   "sha256": 1373,
+   "url": 214542
+  },
+  "90": {
+   "cidr": 1858,
+   "cve": 1867,
+   "ipv4": 1231,
+   "md5": 1294,
+   "sha1": 1294,
+   "sha256": 1295,
+   "url": 105
+  }
+ },
+ "cve": {
+  "kev": 1867,
+  "kev_with_epss": 1867,
+  "kev_ransomware": 366,
+  "epss_model": "v2026.06.15",
+  "epss_date": "2026-12-24",
+  "epss_cves": 434025,
+  "kev_epss_median": 0.5534,
+  "all_epss_median": 0.00592,
+  "kev_epss_below_0_1": 454,
+  "kev_epss_below_0_1_pct": 24.3,
+  "all_epss_at_least_0_1": 17962,
+  "kev_share_of_epss_at_least_0_1_pct": 7.9,
+  "kev_epss_deciles": [
+   0.0264,
+   0.0687,
+   0.1603,
+   0.3099,
+   0.5534,
+   0.7666,
+   0.8827,
+   0.9648,
+   0.9973
+  ],
+  "all_epss_deciles": [
+   0.002,
+   0.0027,
+   0.00347,
+   0.00441,
+   0.00592,
+   0.00845,
+   0.01202,
+   0.01816,
+   0.03561
+  ]
+ },
+ "exports": {
+  "stix": {
+   "indicators": 269826,
+   "bytes": 214716797,
+   "lines": 6344197,
+   "seconds": 4.562
+  },
+  "csv": {
+   "indicators": 269826,
+   "bytes": 55688541,
+   "lines": 269827,
+   "seconds": 2.394
+  },
+  "jsonl": {
+   "indicators": 269826,
+   "bytes": 122210063,
+   "lines": 269826,
+   "seconds": 3.65
+  },
+  "txt": {
+   "indicators": 47240,
+   "bytes": 681214,
+   "lines": 47240,
+   "seconds": 0.528
+  },
+  "suricata": {
+   "indicators": 49260,
+   "bytes": 1513480,
+   "lines": 529,
+   "seconds": 0.061
+  },
+  "ipset": {
+   "indicators": 49098,
+   "bytes": 1839854,
+   "lines": 49100,
+   "seconds": 0.066
+  },
+  "rpz": {
+   "indicators": 162,
+   "bytes": 10017,
+   "lines": 328,
+   "seconds": 0.019
+  }
+ },
+ "seconds": {
+  "ingest": 8.13,
+  "download": 372.63,
+  "scoring": 10.15,
+  "measure": 28.55
+ }
+}

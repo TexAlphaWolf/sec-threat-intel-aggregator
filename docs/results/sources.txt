@@ -1,0 +1,14 @@
+feodo             indicators  weight 0.90  abuse.ch Feodo Tracker: botnet C2 servers
+urlhaus           indicators  weight 0.85  abuse.ch URLhaus: malware distribution URLs (last 30 days) (needs ABUSECH_AUTH_KEY)
+threatfox         indicators  weight 0.80  abuse.ch ThreatFox: IOCs shared by the community (recent additions) (needs ABUSECH_AUTH_KEY)
+bazaar            indicators  weight 0.90  abuse.ch MalwareBazaar: malware sample hashes (last 48 hours) (needs ABUSECH_AUTH_KEY)
+spamhaus_drop     indicators  weight 0.95  Spamhaus DROP: netblocks controlled by criminals (IPv4)
+spamhaus_drop_v6  indicators  weight 0.95  Spamhaus DROP: netblocks controlled by criminals (IPv6)
+et_compromised    indicators  weight 0.60  Proofpoint Emerging Threats: compromised hosts
+blocklist_de      indicators  weight 0.50  blocklist.de: hosts that attacked its sensors in the last 48 hours
+cins              indicators  weight 0.50  CINS Army: hosts with a poor reputation in the Sentinel IPS network
+openphish         indicators  weight 0.75  OpenPhish community feed: phishing URLs
+cisa_kev          indicators  weight 0.90  CISA Known Exploited Vulnerabilities
+tor_exit          context     weight 0.00  Tor Project: current exit relays (context, not malicious by itself)
+epss              enrichment  weight 0.00  FIRST EPSS: probability that a CVE is exploited in the next 30 days
+tranco            allowlist   weight 0.00  Tranco: research list of the most popular domains (allowlist)

@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy
+      - run: pytest --cov
+
+  other-systems:
+    name: test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: pip install -e ".[dev]"
+      - run: pytest
+
+  reference-tools:
+    # every export format read by the tool that consumes it: the OASIS STIX validator, Suricata, BIND's
+    # named-checkzone and the kernel's ipset
+    name: exports checked by STIX validator, Suricata, named-checkzone, ipset
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -e . stix2-validator==3.3.2
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends suricata bind9-utils ipset
+      - name: demo feeds and every export
+        run: |
+          intelagg demo demo
+          intelagg --data demo rebuild
+          mkdir exports
+          for f in stix suricata ipset rpz; do
+            intelagg --data demo export -f "$f" --min-score 0 --now 2026-12-02T06:00:00Z -o "exports/intel.$f"
+          done
+      - run: tools/validate_exports.sh exports
+
+  docker:
+    name: docker image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t intelagg .
+      - name: demo feeds, exports, measurement, HTTP service (read-only root, no capabilities, no network)
+        run: tools/docker_e2e.sh intelagg
+
+  docker-pwsh:
+    name: docker flow from PowerShell
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t intelagg .
+      - shell: pwsh
+        run: ./tools/docker_e2e.ps1 -Image intelagg

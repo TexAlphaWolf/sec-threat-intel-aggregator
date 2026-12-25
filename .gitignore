@@ -1,0 +1,14 @@
+# Downloaded feeds, the database and results stay on your machine
+/data/
+/results*/
+
+__pycache__/
+*.egg-info/
+.venv/
+.coverage
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+build/
+dist/
+/demo/

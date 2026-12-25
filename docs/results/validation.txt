@@ -1,0 +1,3 @@
+STIX (stix2-validator 3.3.2 --strict): [+] STIX JSON: Valid
+Suricata (-T --init-errors-fatal): This is Suricata version 8.0.9 RELEASE exit code 0 i: suricata: This is Suricata version 8.0.9 RELEASE running in SYSTEM mode i: suricata: Configuration provided was successfully loaded. Exiting. rules: 650
+RPZ (named-checkzone, BIND 9.20): zone rpz.intelagg/IN: loaded serial 1798191015 OK

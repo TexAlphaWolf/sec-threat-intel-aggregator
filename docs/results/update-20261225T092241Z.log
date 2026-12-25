@@ -1,0 +1,16 @@
+update at 20261225T092241Z, 387.8 s
+feodo             download unchanged; confirmed: same file as last time
+urlhaus           download new; ingested: 248,523 rows, 248,515 indicators, 6 rejected, +15,437 -634
+threatfox         download new; ingested: 9,881 rows, 7,741 indicators, 0 rejected, +905 -1,528
+bazaar            download new; ingested: 1,270 rows, 3,810 indicators, 0 rejected, +579 -1,347
+spamhaus_drop     download unchanged; confirmed: same file as last time
+spamhaus_drop_v6  download unchanged; confirmed: same file as last time
+et_compromised    download unchanged; confirmed: same file as last time
+blocklist_de      download new; ingested: 26,684 rows, 26,684 indicators, 0 rejected, +2,890 -2,817
+cins              download new; ingested: 15,000 rows, 15,000 indicators, 0 rejected, +4,981 -4,981
+openphish         download unchanged; confirmed: same file as last time
+cisa_kev          download unchanged; confirmed: same file as last time
+tor_exit          download new; ingested: 1,346 rows, 1,346 indicators, 0 rejected, +1 -2
+epss              download skipped (checked 563 min ago; the publisher asks for at most one download every 1440 min); up-to-date
+tranco            download skipped (checked 563 min ago; the publisher asks for at most one download every 1440 min); up-to-date
+
